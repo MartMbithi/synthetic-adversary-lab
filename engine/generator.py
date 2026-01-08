@@ -73,7 +73,7 @@ def _rand(n=12):
     return ''.join(random.choice(string.ascii_letters) for _ in range(n))
 
 
-def GeneratePayload(form):
+def GeneratePayloads(form):
     payload = {}
 
     for field in form["fields"]:
@@ -102,3 +102,4 @@ def GeneratePayload(form):
         payload[form["submit"]["name"]] = form["submit"]["value"]
 
     return payload
+
