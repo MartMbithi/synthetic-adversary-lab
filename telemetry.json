@@ -1,0 +1,132 @@
+[
+  {
+    "time": "2026-01-08T09:38:38.546038",
+    "env": "dev",
+    "event": "FORM_DISCOVERED",
+    "data": {
+      "action": null,
+      "csrf_detected": false,
+      "fields": 7
+    }
+  },
+  {
+    "time": "2026-01-08T09:38:38.546109",
+    "env": "dev",
+    "event": "FORM_DISCOVERED",
+    "data": {
+      "action": "logout",
+      "csrf_detected": false,
+      "fields": 1
+    }
+  },
+  {
+    "time": "2026-01-08T09:38:38.549682",
+    "env": "dev",
+    "event": "FORM_SUBMIT",
+    "data": {
+      "url": "http://127.0.0.1/ivas/views/create_account",
+      "status": 200,
+      "len": 25232
+    }
+  },
+  {
+    "time": "2026-01-08T09:38:38.556271",
+    "env": "dev",
+    "event": "FORM_SUBMIT",
+    "data": {
+      "url": "http://127.0.0.1/ivas/views/logout",
+      "status": 200,
+      "len": 16075
+    }
+  },
+  {
+    "time": "2026-01-08T09:38:38.559840",
+    "env": "dev",
+    "event": "RATE_TEST",
+    "data": {
+      "iteration": 0,
+      "status": 200
+    }
+  },
+  {
+    "time": "2026-01-08T09:38:38.763971",
+    "env": "dev",
+    "event": "RATE_TEST",
+    "data": {
+      "iteration": 1,
+      "status": 200
+    }
+  },
+  {
+    "time": "2026-01-08T09:38:38.973595",
+    "env": "dev",
+    "event": "RATE_TEST",
+    "data": {
+      "iteration": 2,
+      "status": 200
+    }
+  },
+  {
+    "time": "2026-01-08T09:38:39.184856",
+    "env": "dev",
+    "event": "RATE_TEST",
+    "data": {
+      "iteration": 3,
+      "status": 200
+    }
+  },
+  {
+    "time": "2026-01-08T09:38:39.391992",
+    "env": "dev",
+    "event": "RATE_TEST",
+    "data": {
+      "iteration": 4,
+      "status": 200
+    }
+  },
+  {
+    "time": "2026-01-08T09:38:39.599304",
+    "env": "dev",
+    "event": "RATE_TEST",
+    "data": {
+      "iteration": 5,
+      "status": 200
+    }
+  },
+  {
+    "time": "2026-01-08T09:38:39.804993",
+    "env": "dev",
+    "event": "RATE_TEST",
+    "data": {
+      "iteration": 6,
+      "status": 200
+    }
+  },
+  {
+    "time": "2026-01-08T09:38:40.008954",
+    "env": "dev",
+    "event": "RATE_TEST",
+    "data": {
+      "iteration": 7,
+      "status": 200
+    }
+  },
+  {
+    "time": "2026-01-08T09:38:40.215827",
+    "env": "dev",
+    "event": "RATE_TEST",
+    "data": {
+      "iteration": 8,
+      "status": 200
+    }
+  },
+  {
+    "time": "2026-01-08T09:38:40.419526",
+    "env": "dev",
+    "event": "RATE_TEST",
+    "data": {
+      "iteration": 9,
+      "status": 200
+    }
+  }
+]

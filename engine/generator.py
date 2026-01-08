@@ -74,17 +74,20 @@ def _rand(n=12):
 
 
 def GeneratePayloads(form):
+    # Normalize form schema (backward compatible)
+    fields = form.get("fields") or form.get("inputs", [])
+
     payload = {}
 
-    for field in form["fields"]:
-        name = field["name"]
-        ftype = field["type"]
+    for field in fields:
+        name = field.get("name")
+        ftype = field.get("type", "text")
 
         if not name:
             continue
 
         if ftype == "hidden":
-            payload[name] = field["value"]
+            payload[name] = field.get("value", "")
 
         elif ftype == "email":
             payload[name] = f"test_{uuid4().hex[:8]}@example.test"
@@ -98,8 +101,9 @@ def GeneratePayloads(form):
         else:
             payload[name] = "test_value"
 
-    if form.get("submit"):
-        payload[form["submit"]["name"]] = form["submit"]["value"]
+    # Preserve submit button if present
+    submit = form.get("submit")
+    if submit and submit.get("name"):
+        payload[submit["name"]] = submit.get("value", "submit")
 
-    return payload
-
+    return [payload]
