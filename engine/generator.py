@@ -66,22 +66,39 @@
 
 import random
 import string
+from uuid import uuid4
 
 
 def _rand(n=12):
     return ''.join(random.choice(string.ascii_letters) for _ in range(n))
 
 
-def GeneratePayloads(form):
+def GeneratePayload(form):
     payload = {}
-    for field in form["inputs"]:
-        if not field["name"]:
-            continue
-        if field["type"] == "email":
-            payload[field["name"]] = f"{_rand()}@example.test"
-        elif field["type"] == "password":
-            payload[field["name"]] = _rand(16)
-        else:
-            payload[field["name"]] = _rand()
 
-    return [payload]
+    for field in form["fields"]:
+        name = field["name"]
+        ftype = field["type"]
+
+        if not name:
+            continue
+
+        if ftype == "hidden":
+            payload[name] = field["value"]
+
+        elif ftype == "email":
+            payload[name] = f"test_{uuid4().hex[:8]}@example.test"
+
+        elif ftype == "password":
+            payload[name] = "Str0ng!TestP@ss123"
+
+        elif ftype in ("checkbox", "radio"):
+            payload[name] = "on"
+
+        else:
+            payload[name] = "test_value"
+
+    if form.get("submit"):
+        payload[form["submit"]["name"]] = form["submit"]["value"]
+
+    return payload
