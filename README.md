@@ -12,7 +12,7 @@ as intended.
 
 ---
 
-## 🚨 Legal & Ethical Notice
+## Legal & Ethical Notice
 
 This framework **MUST ONLY** be used against:
 - Systems you own, **or**
@@ -150,19 +150,3 @@ This allows precise correlation between external simulation and internal defense
 
 Synthetic Adversary Lab exists to shift bot defense testing **left**—
 from production firefighting to intentional, measurable pre-production validation.
-
----
-
-## Roadmap (Optional)
-- CI/CD gating
-- PDF report export
-- Defense regression diffing
-- Visualization dashboards
-- Plugin-based scenario engine
-
----
-
-## Author
-
-Internal Security Engineering Tooling  
-Use responsibly.
